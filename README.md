@@ -1,14 +1,14 @@
 # Daniel Morgan
 
-Business + Computer Science @ the University of British Columbia · Vancouver, BC · Dean’s Honour Roll · 3× hackathon winner
+Business + Computer Science @ UBC · Vancouver, BC · Dean’s Honour Roll · 3× hackathon winner
 
 I build practical software at the intersection of product and engineering.
 
 ## Projects
 
-- [SURGE](https://github.com/dnlmorgan/SURGE) — Flood response platform; won Best Use of Snowflake at StormHacks ’26.
-- [UBC-Pair](https://github.com/dnlmorgan/UBC-Pair) — Campus matchmaking; UBC BUCS Hackathon Audience Favourite.
-- [Viora](https://github.com/dnlmorgan/Viora) — Conversational AI trip planner that builds personalized itineraries around an interactive map.
+- [SURGE](https://github.com/dnlmorgan/SURGE): Flood response platform; won Best Use of Snowflake at StormHacks ’26.
+- [UBC-Pair](https://github.com/dnlmorgan/UBC-Pair): Campus matchmaking; UBC BUCS Hackathon Audience Favourite.
+- [Viora](https://github.com/dnlmorgan/Viora): Conversational AI trip planner that builds personalized itineraries around an interactive map.
 
 ## Experience
 
