@@ -6,13 +6,15 @@ Here are a few things I’ve built.
 
 ## Projects
 
-- [SURGE](https://github.com/dnlmorgan/SURGE) — A flood response platform that won Best Use of Snowflake at StormHacks ’26.
-- [UBC-Pair](https://github.com/dnlmorgan/UBC-Pair) — Helps UBC students find compatible people; Audience Favourite at the UBC BUCS Hackathon.
-- [Viora](https://github.com/dnlmorgan/Viora) — A conversational trip planner that turns your preferences into an itinerary on an interactive map.
+- 🍽️ [Biteo](https://github.com/dnlmorgan/Biteo) — 🚧 In progress: planning an AI food recognition and nutrition tracker with PyTorch, OpenCV, and Next.js.
+- 🌊 [SURGE](https://github.com/dnlmorgan/SURGE) — A flood response platform that won Best Use of Snowflake at StormHacks ’26.
+- ❤️ [UBC-Pair](https://github.com/dnlmorgan/UBC-Pair) — A dating app for UBC students; Audience Favourite at the UBC BUCS Hackathon.
+- 🍜 [Venn](https://github.com/dnlmorgan/Venn) — A TypeScript app that filters restaurants by group budgets and dietary needs, then ranks cuisine matches.
+- 🗺️ [Viora](https://github.com/dnlmorgan/Viora) — A conversational trip planner that turns your preferences into an itinerary on an interactive map.
 
 ## Experience
 
-- **Software Engineering Intern, GeoIntel** — Worked on computer vision for city tree-canopy mapping.
+- 🌳 **Software Engineering Intern, GeoIntel** — Worked on computer vision for city tree-canopy mapping.
 
 ## Tools
 
